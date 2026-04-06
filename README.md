@@ -90,4 +90,3 @@ Follow these steps to run the project locally:
 
 ---
 
-Built with ❤️ by the Antigravity Team.
