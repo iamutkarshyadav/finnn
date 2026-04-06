@@ -1,0 +1,85 @@
+import type { Transaction } from '../types/finance';
+import { subDays, format, subMonths } from 'date-fns';
+
+export const mockTransactions: Transaction[] = [
+  {
+    id: '1',
+    date: format(new Date(), 'yyyy-MM-dd'),
+    description: 'Monthly Salary',
+    category: 'Salary',
+    amount: 5000,
+    type: 'income',
+  },
+  {
+    id: '2',
+    date: format(subDays(new Date(), 2), 'yyyy-MM-dd'),
+    description: 'Whole Foods Market',
+    category: 'Food',
+    amount: 156.40,
+    type: 'expense',
+  },
+  {
+    id: '3',
+    date: format(subDays(new Date(), 5), 'yyyy-MM-dd'),
+    description: 'Apple Store - iPhone',
+    category: 'Shopping',
+    amount: 999,
+    type: 'expense',
+  },
+  {
+    id: '4',
+    date: format(subDays(new Date(), 10), 'yyyy-MM-dd'),
+    description: 'Gas Station',
+    category: 'Transport',
+    amount: 45.00,
+    type: 'expense',
+  },
+  {
+    id: '5',
+    date: format(subDays(new Date(), 15), 'yyyy-MM-dd'),
+    description: 'Netflix Subscription',
+    category: 'Entertainment',
+    amount: 15.99,
+    type: 'expense',
+  },
+  {
+    id: '6',
+    date: format(subDays(new Date(), 20), 'yyyy-MM-dd'),
+    description: 'Utility Bill',
+    category: 'Bills',
+    amount: 230.50,
+    type: 'expense',
+  },
+  {
+    id: '7',
+    date: format(subDays(new Date(), 25), 'yyyy-MM-dd'),
+    description: 'Rent Payment',
+    category: 'Housing',
+    amount: 1800,
+    type: 'expense',
+  },
+  {
+    id: '8',
+    date: format(subMonths(new Date(), 1), 'yyyy-MM-dd'),
+    description: 'Freelance Project',
+    category: 'Salary',
+    amount: 1200,
+    type: 'income',
+  },
+  {
+    id: '9',
+    date: format(subDays(new Date(), 3), 'yyyy-MM-dd'),
+    description: 'Starbucks Coffee',
+    category: 'Food',
+    amount: 6.50,
+    type: 'expense',
+  },
+  {
+    id: '10',
+    date: format(subDays(new Date(), 7), 'yyyy-MM-dd'),
+    description: 'Amazon Purchase',
+    category: 'Shopping',
+    amount: 89.99,
+    type: 'expense',
+  }
+];
